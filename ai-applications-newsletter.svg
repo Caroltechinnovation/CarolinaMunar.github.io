@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1800" viewBox="0 0 1200 1800" role="img" aria-labelledby="title desc">
+<title id="title">AI Field Notes: AI Moves into the Workflow</title>
+<desc id="desc">A navy, gold, and paper editorial newsletter comparing AI applications in healthcare, robotics, and finance, with workflow illustrations and evidence caveats.</desc>
+<defs>
+  <style>
+    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .sans { font-family: Arial, Helvetica, sans-serif; }
+    .navy { fill: #0B2545; }
+    .ink { fill: #152536; }
+    .muted { fill: #526477; }
+    .blue { fill: #165D9C; }
+    .gold { fill: #C99424; }
+    .softgold { fill: #F1CC77; }
+    .paper { fill: #F7F8FA; }
+    .white { fill: #FFFFFF; }
+    .rule { stroke: #D9E1E8; stroke-width: 2; }
+    .smallcap { font-family: Arial, Helvetica, sans-serif; font-size: 18px; font-weight: 700; letter-spacing: 3px; }
+    .body { font-family: Arial, Helvetica, sans-serif; font-size: 22px; }
+    .label { font-family: Arial, Helvetica, sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 1.7px; }
+  </style>
+</defs>
+<rect width="1200" height="1800" fill="#F7F8FA"/>
+<rect width="1200" height="12" fill="#C99424"/>
+<!-- Editorial masthead -->
+<text x="82" y="78" class="smallcap gold">AI FIELD NOTES  /  INDUSTRY EDITION</text>
+<text x="1118" y="78" text-anchor="end" class="sans muted" font-size="17" letter-spacing="1.2">DECEMBER 6, 2026</text>
+<text x="80" y="185" class="serif navy" font-size="84" font-weight="700" letter-spacing="-2">AI moves into</text>
+<text x="80" y="275" class="serif navy" font-size="84" font-weight="700" letter-spacing="-2">the workflow.</text>
+<text x="84" y="330" class="sans muted" font-size="25">Three launches show where AI is starting to help with real work.</text>
+<text x="84" y="367" class="sans muted" font-size="25">The promise is practical; the proof is still developing.</text>
+<line x1="82" y1="405" x2="1118" y2="405" stroke="#C99424" stroke-width="3"/>
+<text x="84" y="441" class="label blue">HEALTHCARE</text>
+<circle cx="224" cy="435" r="3" fill="#C99424"/>
+<text x="244" y="441" class="label blue">ROBOTICS</text>
+<circle cx="363" cy="435" r="3" fill="#C99424"/>
+<text x="384" y="441" class="label blue">FINANCE</text>
+<!-- Healthcare -->
+<g>
+  <circle cx="98" cy="503" r="21" fill="#C99424"/>
+  <text x="98" y="510" text-anchor="middle" class="sans white" font-size="15" font-weight="700">01</text>
+  <text x="136" y="510" class="label blue">HEALTHCARE</text>
+  <rect x="953" y="482" width="165" height="38" rx="19" fill="#FFFFFF" stroke="#C99424" stroke-width="1.5"/>
+  <text x="1035" y="506" text-anchor="middle" class="label gold">PREVIEW</text>
+  <text x="98" y="562" class="serif navy" font-size="36" font-weight="700">Gemini for healthcare</text>
+  <text x="100" y="601" class="body muted">Google Cloud connects records, billing, and clinical guidance to prepare workflows.</text>
+  <rect x="100" y="625" width="290" height="52" rx="7" class="white" stroke="#D9E1E8"/>
+  <text x="245" y="657" text-anchor="middle" class="sans ink" font-size="19" font-weight="700">Records + policies</text>
+  <path d="M402 651h28m-8-8 8 8-8 8" fill="none" stroke="#C99424" stroke-width="2.5"/>
+  <rect x="445" y="625" width="310" height="52" rx="7" class="white" stroke="#D9E1E8"/>
+  <text x="600" y="657" text-anchor="middle" class="sans ink" font-size="19" font-weight="700">AI assembles context</text>
+  <path d="M768 651h28m-8-8 8 8-8 8" fill="none" stroke="#C99424" stroke-width="2.5"/>
+  <rect x="811" y="625" width="307" height="52" rx="7" class="white" stroke="#D9E1E8"/>
+  <text x="964" y="657" text-anchor="middle" class="sans ink" font-size="19" font-weight="700">Clinician reviews</text>
+  <line x1="100" y1="700" x2="1118" y2="700" class="rule"/>
+  <text x="100" y="733" class="sans navy" font-size="17" font-weight="700" letter-spacing=".7">WHY IT MATTERS</text>
+  <text x="286" y="733" class="sans muted" font-size="18">Could reduce time spent assembling information. Independent outcome gains</text>
+  <text x="286" y="759" class="sans muted" font-size="18">have not been reported.</text>
+</g>
+<line x1="82" y1="790" x2="1118" y2="790" class="rule"/>
+<!-- Robotics -->
+<g>
+  <circle cx="98" cy="835" r="21" fill="#165D9C"/>
+  <text x="98" y="842" text-anchor="middle" class="sans white" font-size="15" font-weight="700">02</text>
+  <text x="136" y="842" class="label blue">ROBOTICS</text>
+  <rect x="878" y="814" width="240" height="38" rx="19" fill="#FFFFFF" stroke="#165D9C" stroke-width="1.5"/>
+  <text x="998" y="838" text-anchor="middle" class="label blue">PROOF OF CONCEPT</text>
+  <text x="98" y="895" class="serif navy" font-size="36" font-weight="700">Gemini Robotics 2.5</text>
+  <text x="100" y="934" class="body muted">Google DeepMind’s model turns visual and language input into robot actions.</text>
+  <rect x="100" y="958" width="290" height="52" rx="7" class="white" stroke="#D9E1E8"/>
+  <text x="245" y="990" text-anchor="middle" class="sans ink" font-size="19" font-weight="700">Parts in bins</text>
+  <path d="M402 984h28m-8-8 8 8-8 8" fill="none" stroke="#C99424" stroke-width="2.5"/>
+  <rect x="445" y="958" width="310" height="52" rx="7" class="white" stroke="#D9E1E8"/>
+  <text x="600" y="990" text-anchor="middle" class="sans ink" font-size="19" font-weight="700">Apollo 2 kits trays</text>
+  <path d="M768 984h28m-8-8 8 8-8 8" fill="none" stroke="#C99424" stroke-width="2.5"/>
+  <rect x="811" y="958" width="307" height="52" rx="7" class="white" stroke="#D9E1E8"/>
+  <text x="964" y="990" text-anchor="middle" class="sans ink" font-size="19" font-weight="700">Parts reach the line</text>
+  <line x1="100" y1="1033" x2="1118" y2="1033" class="rule"/>
+  <text x="100" y="1066" class="sans navy" font-size="17" font-weight="700" letter-spacing=".7">96% REPORTED</text>
+  <text x="267" y="1066" class="sans muted" font-size="18">Company-reported pilot success rate. Trial count and human intervention</text>
+  <text x="267" y="1092" class="sans muted" font-size="18">rate were not disclosed.</text>
+</g>
+<line x1="82" y1="1122" x2="1118" y2="1122" class="rule"/>
+<!-- Finance -->
+<g>
+  <circle cx="98" cy="1167" r="21" fill="#C99424"/>
+  <text x="98" y="1174" text-anchor="middle" class="sans white" font-size="15" font-weight="700">03</text>
+  <text x="136" y="1174" class="label gold">FINANCE</text>
+  <rect x="953" y="1146" width="165" height="38" rx="19" fill="#FFFFFF" stroke="#C99424" stroke-width="1.5"/>
+  <text x="1035" y="1170" text-anchor="middle" class="label gold">EARLY ACCESS</text>
+  <text x="98" y="1227" class="serif navy" font-size="36" font-weight="700">Veefin AI OS</text>
+  <text x="100" y="1266" class="body muted">Banks can configure agents for credit memos, trade documents, and payments.</text>
+  <rect x="100" y="1290" width="290" height="52" rx="7" class="white" stroke="#D9E1E8"/>
+  <text x="245" y="1322" text-anchor="middle" class="sans ink" font-size="19" font-weight="700">Bank documents</text>
+  <path d="M402 1316h28m-8-8 8 8-8 8" fill="none" stroke="#C99424" stroke-width="2.5"/>
+  <rect x="445" y="1290" width="310" height="52" rx="7" class="white" stroke="#D9E1E8"/>
+  <text x="600" y="1322" text-anchor="middle" class="sans ink" font-size="19" font-weight="700">Agent prepares / checks</text>
+  <path d="M768 1316h28m-8-8 8 8-8 8" fill="none" stroke="#C99424" stroke-width="2.5"/>
+  <rect x="811" y="1290" width="307" height="52" rx="7" class="white" stroke="#D9E1E8"/>
+  <text x="964" y="1322" text-anchor="middle" class="sans ink" font-size="19" font-weight="700">Staff reviews / approves</text>
+  <line x1="100" y1="1365" x2="1118" y2="1365" class="rule"/>
+  <text x="100" y="1398" class="sans navy" font-size="17" font-weight="700" letter-spacing=".7">12 INSTITUTIONS</text>
+  <text x="279" y="1398" class="sans muted" font-size="18">Limited early-access cohort announced; product performance results</text>
+  <text x="279" y="1424" class="sans muted" font-size="18">were not disclosed.</text>
+</g>
+<!-- Closing editorial signal -->
+<rect x="82" y="1460" width="1036" height="190" rx="10" fill="#0B2545"/>
+<rect x="82" y="1460" width="7" height="190" rx="3" fill="#C99424"/>
+<text x="116" y="1505" class="smallcap softgold" font-size="15">THE SIGNAL</text>
+<text x="116" y="1554" class="serif white" font-size="34" font-weight="700">Less routine coordination is the promise.</text>
+<text x="116" y="1596" class="sans" fill="#E5ECF3" font-size="21">The proof to watch: reliability, errors, human intervention, auditability, and cost.</text>
+<text x="116" y="1628" class="sans" fill="#B8C7D6" font-size="16">Banking teams are also weighing the costs of AI agents before deployment.</text>
+<!-- Source note -->
+<line x1="82" y1="1680" x2="1118" y2="1680" stroke="#D9E1E8" stroke-width="1.5"/>
+<text x="84" y="1718" class="label navy">SOURCES · APA AUTHOR-DATE CITATIONS</text>
+<text x="84" y="1750" class="sans muted" font-size="16">Google Cloud · Hughes · Gioino · Parada · Cook · Veefin Solutions · Bautzer</text>
+<text x="1118" y="1750" text-anchor="end" class="sans muted" font-size="15">FULL REFERENCES IN ARTIFACT 5 DETAILS</text>
+</svg>
